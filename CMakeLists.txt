@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 2.8.3)
+cmake_minimum_required(VERSION 3.5)
 project(carla_msgs)
 
 find_package(ros_environment REQUIRED)
@@ -25,7 +25,8 @@ set(MSG_FILES
     CarlaTrafficLightStatus.msg
     CarlaTrafficLightStatusList.msg
     CarlaWalkerControl.msg
-    CarlaWeatherParameters.msg)
+    CarlaWeatherParameters.msg
+    GradientVec.msg)
 
 if(${ROS_VERSION} EQUAL 1)
   cmake_minimum_required(VERSION 2.8.3)
